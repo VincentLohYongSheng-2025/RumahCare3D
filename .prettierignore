@@ -1,0 +1,6 @@
+AGENTS.md
+PRD.md
+DEVELOPMENT_PLAN.md
+package-lock.json
+dist-supabase/
+supabase/supabase.lock
